@@ -1,0 +1,5 @@
+id,raw_case_no,bench,canonical,status,reason
+1,Rv. 0042/24,HARBOR,RV/42/2024,VALID,
+2,Review No. 42 of 2024,HARBOR,RV/42/2024,VALID,
+3,RV 42/2024,HILL,RV/42/2024,VALID,
+4,RV 0/2024,HILL,,INVALID,NUMBER_ZERO

@@ -1,0 +1,4 @@
+case_id,order_date,appeal_type,copy_applied_on,copy_ready_on,filed_on
+F01,02-06-2025,STANDARD,,,11-06-2025
+F02,03-06-2025,STANDARD,04-06-2025,05-06-2025,
+F03,03-06-2025,OTHER,,,

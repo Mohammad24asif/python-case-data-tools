@@ -1,0 +1,23 @@
+{
+  "case_number": "RV 42/2024",
+  "cnr": "DEMO-042",
+  "total_listings": 3,
+  "effective_hearings": 2,
+  "first_hearing_date": "2025-04-01",
+  "last_hearing_date": "2025-04-15",
+  "judges": [
+    "M. VALE"
+  ],
+  "adjournments": 1,
+  "longest_gap_days": 14,
+  "next_date": null,
+  "petitioners": [
+    "HARBOR GUILD"
+  ],
+  "respondents": [
+    "HILL COUNCIL"
+  ],
+  "petitioners_advocates": [
+    "L. REED"
+  ]
+}

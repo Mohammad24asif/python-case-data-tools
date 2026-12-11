@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.vscode/
+/normalized.csv
+/duplicates.json
+/deadlines.csv
+/out.json

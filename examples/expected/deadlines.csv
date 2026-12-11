@@ -1,0 +1,4 @@
+case_id,appeal_type,order_date,excluded_days,raw_last_day,deadline,status,day_count,note
+F01,STANDARD,2025-06-02,0,2025-06-12,2025-06-13,IN_TIME,2,
+F02,STANDARD,2025-06-03,2,2025-06-15,2025-06-16,OPEN,1,
+F03,OTHER,2025-06-03,,,,DATA_ERROR,,UNKNOWN_APPEAL_TYPE
